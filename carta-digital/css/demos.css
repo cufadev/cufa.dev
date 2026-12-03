@@ -1,6 +1,17 @@
 /* Sección: ejemplos. */
-.demos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-@media (max-width:760px){.demos{grid-template-columns:1fr}}
+/* Bento: 4+2 / 2+2+2 / 3+3 */
+.demos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.demo{grid-column:span 2}
+.demo:nth-child(1){grid-column:span 4}
+.demo:nth-child(n+6){grid-column:span 3}
+@media (min-width:901px){
+  .demo:nth-child(1){display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr auto;column-gap:22px;padding-left:0}
+  .demo:nth-child(1) .shot{grid-column:1;grid-row:1/-1;height:auto;margin:-22px 0 -20px;contain:size}
+  .demo:nth-child(1)>:not(.shot){grid-column:2;justify-self:start}
+  .demo:nth-child(1) h3{font-size:48px}
+}
+@media (max-width:900px){.demo,.demo:nth-child(n){grid-column:span 3}.demo:nth-child(1){grid-column:1/-1}}
+@media (max-width:640px){.demo,.demo:nth-child(n){grid-column:1/-1}}
 .demo{border:1.5px solid var(--ink);border-radius:2px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:10px}
 .demo .kind{font-family:var(--font-mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
 .demo h3{font-family:var(--font-display);font-weight:400;font-size:32px;line-height:1;margin:0}
