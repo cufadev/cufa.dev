@@ -3,23 +3,70 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.cufadev.xyz" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.cufadev.xyz"
+        }
+      ],
       "destination": "https://cufadev.xyz/$1",
       "permanent": true
+    },
+    {
+      "source": "/carta-digital",
+      "missing": [
+        {
+          "type": "query",
+          "key": "l"
+        }
+      ],
+      "destination": "https://getdishub.app/",
+      "permanent": false
+    },
+    {
+      "source": "/carta-digital/",
+      "missing": [
+        {
+          "type": "query",
+          "key": "l"
+        }
+      ],
+      "destination": "https://getdishub.app/",
+      "permanent": false
+    },
+    {
+      "source": "/carta-digital/index.html",
+      "missing": [
+        {
+          "type": "query",
+          "key": "l"
+        }
+      ],
+      "destination": "https://getdishub.app/",
+      "permanent": false
     }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
       ]
     },
     {
       "source": "/contact.vcf",
       "headers": [
-        { "key": "Content-Type", "value": "text/vcard; charset=utf-8" },
-        { "key": "Content-Disposition", "value": "inline; filename=\"facundo-gonzalez.vcf\"" }
+        {
+          "key": "Content-Type",
+          "value": "text/vcard; charset=utf-8"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"facundo-gonzalez.vcf\""
+        }
       ]
     }
   ]
