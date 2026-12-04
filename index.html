@@ -174,6 +174,18 @@
   <meta name="google-site-verification" content="Dm642CIudVKzp27GO3zfsTnZa1nJ9CFGrA1RHx7oJgs" />
   <meta name="google-site-verification" content="wfLaVKQg5KlNpWwYXEnU0Ikc5EjnYVMgp6X2lhKYCbA" />
 <script src="/js/transicion.js?v=5"></script>
+  <style>
+    /* bento: soluciones */
+    #soluciones .soluciones-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;background:none;border:0}
+    #soluciones .solucion-card{display:flex;flex-direction:column;border:1px solid var(--border)}
+    #soluciones .solucion-footer{margin-top:auto}
+    #soluciones .solucion-card--hero{grid-column:1/-1;border-color:var(--orange)}
+    #soluciones .solucion-card:not(.solucion-card--hero):is(:nth-child(2),:nth-child(5),:nth-child(6)){grid-column:span 2}
+    @media(max-width:900px){
+      #soluciones .soluciones-grid{grid-template-columns:1fr}
+      #soluciones .solucion-card,#soluciones .solucion-card:not(.solucion-card--hero):is(:nth-child(2),:nth-child(5),:nth-child(6)){grid-column:auto}
+    }
+  </style>
 </head>
 
 <body>
@@ -479,7 +491,7 @@
         <h2 class="soluciones-titulo" data-i18n="soluciones.titulo">
           Productos<br>
           <span>listos.</span>
-          <small class="titulo-sub">Soluciones que ya funcionan, con demos</small>
+          <small class="titulo-sub">Soluciones que ya funcionan</small>
         </h2>
       </div>
       <p class="soluciones-desc" data-i18n="soluciones.desc">No solo proyectos a medida — también tengo soluciones construidas con demanda real, listas para adaptar y desplegar en semanas para tu negocio.</p>
@@ -557,7 +569,7 @@
       </div>
 
       <!-- S·02 -->
-      <a class="solucion-card solucion-card--link" href="https://reservas-resto.netlify.app/" target="_blank" rel="noopener noreferrer">
+      <div class="solucion-card">
         <div class="solucion-card-top">
           <span class="solucion-num">S·02</span>
           <svg class="solucion-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -577,7 +589,6 @@
           <li>Horarios, cupos y días bloqueados configurables</li>
         </ul>
         <p class="solucion-ideal"><span class="solucion-ideal-label" data-i18n="solucion.ideal.label">Ideal para</span> <span data-i18n="solucion.02.ideal">Restaurantes, canchas, peluquerías y consultorios.</span></p>
-        <span class="solucion-demo-btn" data-i18n="solucion.demo.btn" data-after="Ir a la demo →">Ir a la demo →</span>
         <div class="solucion-footer">
           <div class="caso-tags">
             <span class="tag">React</span>
@@ -586,10 +597,10 @@
           </div>
           <span class="solucion-status" data-i18n="solucion.estado.disponible">Disponible</span>
         </div>
-      </a>
+      </div>
 
       <!-- S·03 -->
-      <a class="solucion-card solucion-card--link" href="/carta-digital/">
+      <div class="solucion-card">
         <div class="solucion-card-top">
           <span class="solucion-num">S·03</span>
           <svg class="solucion-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -613,15 +624,16 @@
           <li>Marcás platos agotados con un toque</li>
         </ul>
         <p class="solucion-ideal"><span class="solucion-ideal-label" data-i18n="solucion.ideal.label">Ideal para</span> <span data-i18n="solucion.03.ideal">Bares, restaurantes, cafeterías y heladerías.</span></p>
-        <span class="solucion-demo-btn" data-i18n="solucion.03.btn" data-after-key="solucion.03.btn" data-after="Ver propuesta →">Ver propuesta →</span>
         <div class="solucion-footer">
           <div class="caso-tags">
-            <span class="tag">React</span>
-            <span class="tag">Supabase</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Google Sheets</span>
           </div>
           <span class="solucion-status" data-i18n="solucion.estado.disponible">Disponible</span>
         </div>
-      </a>
+      </div>
 
       <!-- S·04 -->
       <div class="solucion-card">
@@ -653,7 +665,7 @@
       </div>
 
       <!-- S·05 -->
-      <a class="solucion-card solucion-card--link" href="https://hub-brava.netlify.app/" target="_blank" rel="noopener noreferrer">
+      <div class="solucion-card">
         <div class="solucion-card-top">
           <span class="solucion-num">S·05</span>
           <svg class="solucion-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -674,7 +686,6 @@
           <li>Cambiás el destino cuando quieras, sin reimprimir</li>
         </ul>
         <p class="solucion-ideal"><span class="solucion-ideal-label" data-i18n="solucion.ideal.label">Ideal para</span> <span data-i18n="solucion.05.ideal">Bares y restaurantes con salón.</span></p>
-        <span class="solucion-demo-btn" data-i18n="solucion.demo.btn" data-after="Ir a la demo →">Ir a la demo →</span>
         <div class="solucion-footer">
           <div class="caso-tags">
             <span class="tag">NFC</span>
@@ -683,7 +694,7 @@
           </div>
           <span class="solucion-status" data-i18n="solucion.estado.disponible">Disponible</span>
         </div>
-      </a>
+      </div>
 
       <!-- S·06 -->
       <div class="solucion-card">
@@ -719,7 +730,7 @@
 
 
       <!-- S·07 -->
-      <a class="solucion-card solucion-card--link" href="prode-2026/index.html" target="_blank" rel="noopener">
+      <div class="solucion-card">
         <div class="solucion-card-top">
           <span class="solucion-num">S·07</span>
           <svg class="solucion-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -738,7 +749,6 @@
           <li>Hecho para el Mundial; se adapta a cualquier torneo</li>
         </ul>
         <p class="solucion-ideal"><span class="solucion-ideal-label" data-i18n="solucion.ideal.label">Ideal para</span> <span data-i18n="solucion.07.ideal">Bares y cervecerías con pantallas los días de partido.</span></p>
-        <span class="solucion-demo-btn" data-i18n="solucion.demo.btn" data-after="Ir a la demo →">Ir a la demo →</span>
         <div class="solucion-footer">
           <div class="caso-tags">
             <span class="tag">React</span>
@@ -747,7 +757,7 @@
           </div>
           <span class="solucion-status" data-i18n="solucion.estado.disponible">Disponible</span>
         </div>
-      </a>
+      </div>
 
     </div>
 
@@ -1003,7 +1013,7 @@
     </ul>
   </footer>
 
-  <script src="js/script.js?v=20261125d"></script>
+  <script src="js/script.js?v=20261204a"></script>
   <script>
     (function () {
       const meses = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
