@@ -43,6 +43,7 @@ tickLoader();
 const fotos = [
   { src: 'photo33.webp',           alt: 'Fotografía 033',          num: '033',  clase: 'tall', caption: 'Fiestas de la Cerveza', location: 'Entre Ríos - 2025' },
   { src: 'photo46.webp',           alt: 'Fotografía 046',          num: '0046',               caption: 'Cumple primer año', location: 'Caba, Bs As - 2018' },
+  { src: '_CSC8251.webp',          alt: 'Guantes de jardinería, pala y plantas variegadas sobre cemento a pleno sol', num: '8251', clase: 'tall', caption: 'Primavera', location: 'Producto - 2024' },
   { src: 'photo74.webp',           alt: 'Fotografía 074',          num: '074',  clase: 'wide', caption: 'Lo de Mario', location: 'Bs As, CABA - 2017' },
   { src: 'photo4.webp',            alt: 'Fotografía 004',          num: '004'                },
   { src: 'photo67.webp',           alt: 'Fotografía 067',          num: '067',  clase: 'tall' },
