@@ -204,6 +204,9 @@ nav.scrolled::before { opacity: 1; }
   display: block;
 }
 
+/* fiestas: la foto ya es B/N salvo el gorro rojo */
+.hero-photo img.hero-navidad { filter: contrast(1.05); }
+
 .hero-photo::after {
   content: '';
   position: absolute;

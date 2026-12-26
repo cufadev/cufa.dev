@@ -160,7 +160,6 @@
 ════════════════════════════════════════ -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="img/cufa.webp" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" media="print" onload="this.media='all'"
     href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap">
   <link rel="stylesheet" media="print" onload="this.media='all'"
@@ -169,7 +168,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   </noscript>
-  <link rel="stylesheet" href="css/style.css?v=20261205b">
+  <link rel="stylesheet" href="css/style.css?v=20261226a">
   <link rel="stylesheet" href="css/hardcore.css?v=20261024d">
   <meta name="google-site-verification" content="Dm642CIudVKzp27GO3zfsTnZa1nJ9CFGrA1RHx7oJgs" />
   <meta name="google-site-verification" content="wfLaVKQg5KlNpWwYXEnU0Ikc5EjnYVMgp6X2lhKYCbA" />
@@ -255,7 +254,15 @@
     </div>
 
     <div class="hero-photo">
-      <img src="./img/cufa.webp" alt="Facundo González, desarrollador web — CUFA" width="864" height="999" fetchpriority="high">
+      <img src="./img/cufanav.webp" class="hero-navidad" alt="Facundo González, desarrollador web — CUFA" width="927" height="1113" fetchpriority="high">
+      <script>
+        (function (img) {
+          // Foto navideña hasta Reyes; desde el 7/1/2027 vuelve la de siempre
+          if (Date.now() < Date.parse('2027-01-07T00:00:00-03:00')) return;
+          img.src = './img/cufa.webp'; img.width = 864; img.height = 999;
+          img.classList.remove('hero-navidad');
+        })(document.querySelector('.hero-navidad'));
+      </script>
       <div
         style="width:100%;height:100%;background:linear-gradient(135deg,#111 0%,#1a1a1a 100%);display:flex;align-items:center;justify-content:center;">
         <span
@@ -443,7 +450,7 @@
         <div class="caso-info">
           <div class="caso-num">017</div>
           <div class="caso-nombre">Fiesta de la Cerveza · Santa Anita</div>
-          <ul class="caso-ecosistema" data-i18n="caso.015.eco"><li>Landing con cuenta regresiva, bandas, cervecerías, sponsors y galería</li><li>Mapa y accesos para llegar al balneario</li><li>Compra online de entradas con QR, lista para activar al conectar la pasarela de pago</li><li>Sistema de verificación en la puerta: cada entrada se valida una sola vez</li><li>Dominio oficial del municipio</li></ul>
+          <ul class="caso-ecosistema" data-i18n="caso.015.eco"><li>Web oficial con cuenta regresiva, bandas, cervecerías, galería y cómo llegar</li><li>Auspiciantes y organizador destacados, con enlace a sus redes</li><li>Entradas con QR y pago integrado con Fiserv, probado en entorno de prueba; la venta se habilita tras la homologación</li><li>Verificador para la puerta: cada entrada se valida una sola vez</li><li>Control de ventas desde el celular, con descarga en planilla</li><li>Dominio oficial del municipio</li></ul>
           <div class="caso-tags">
             <span class="tag">Web</span>
             <span class="tag">UX/UI</span>
@@ -1018,7 +1025,7 @@
     </ul>
   </footer>
 
-  <script src="js/script.js?v=20261205c"></script>
+  <script src="js/script.js?v=20261224a"></script>
   <script>
     (function () {
       const meses = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
